@@ -1,19 +1,19 @@
 {
     "profile": {
         "name": "Mohamed Raiyan",
-        "title": "Software Engineer / AI Engineer",
+        "title": "Senior Software Engineer | AI Engineer",
         "subtitle": "Backend Engineer · Full-Stack Developer · Applied AI",
-        "company": "Open to Work · Stockholm",
-        "tagline": "Building scalable backend systems, cloud-based APIs, and AI-driven solutions — 9+ years turning complex problems into clean, reliable software.",
-        "bio": "Senior Software Engineer with 9+ years of experience building scalable backend systems, cloud-based applications, and high-performance APIs. Skilled in Python, TypeScript, JavaScript, and PHP, with a strong track record in distributed systems, microservices, and AI-driven automation. Currently freelancing as a Software / AI Engineer, building RAG, clinical decision-support, document-analysis and multi-tenant SaaS systems with LLMs and locally deployed small models. Holds an MSc in Computer and Systems Sciences from Stockholm University. Currently based in Eskilstuna, Sweden and seeking a software engineering role to build reliable, innovative products.",
-        "location": "Eskilstuna, Sweden",
-        "nationality": "Job Seeker Visa · Valid until Dec 2026 · Open to Sponsorship 🇸🇪",
+        "company": "Available Immediately · Dubai",
+        "tagline": "Building scalable backend systems, REST APIs and production AI applications — 9+ years, the last three focused on large language models.",
+        "bio": "Software and AI engineer with 9+ years building scalable backend systems, high-performance REST APIs and AI-powered applications, the last three focused on large language models in production. Hands-on with generative AI, retrieval-augmented generation (RAG), agentic tool-calling systems, multi-provider LLM architecture and local or quantized model deployment, in Python and TypeScript. MSc in Computer and Systems Sciences, Stockholm University. Based in Dubai, United Arab Emirates, available immediately and open to UAE visa sponsorship.",
+        "location": "Dubai, United Arab Emirates",
+        "nationality": "Available Immediately · Open to UAE Visa Sponsorship 🇦🇪",
         "dob": "MSc Computer & Systems Sciences · Stockholm University",
         "languages": "English (Fluent) · Swedish (Learning)"
     },
     "contact": {
-        "phone": "+46767516351",
-        "phoneDisplay": "+46 767 516 351",
+        "phone": "+971565760577",
+        "phoneDisplay": "+971 56 576 0577",
         "email": "raiyanmfm@gmail.com",
         "linkedin": "https://www.linkedin.com/in/raiyans/",
         "linkedinDisplay": "linkedin.com/in/raiyans",
@@ -32,9 +32,9 @@
             "label": "Daily API Requests"
         },
         {
-            "count": 60,
-            "suffix": "%",
-            "label": "Manual Work Reduced"
+            "count": 3,
+            "suffix": "+",
+            "label": "Years of LLMs in Production"
         },
         {
             "count": 2,
@@ -46,13 +46,13 @@
         "skills": {
             "title": "Core Skills & Tools",
             "card": {
-                "description": "Python, TypeScript, FastAPI, NestJS, React, Next.js, LangChain, RAG, Azure OpenAI, Docker, PostgreSQL and more.",
+                "description": "Python, TypeScript, FastAPI, NestJS, React, Next.js, LangChain, LangGraph, GraphRAG, Azure OpenAI, Docker, PostgreSQL, Neo4j and more.",
                 "tags": [
                     "Python",
                     "AI/LLM",
+                    "GraphRAG",
                     "Full-Stack",
                     "DevOps",
-                    "ML",
                     "Cloud"
                 ]
             },
@@ -87,19 +87,19 @@
                     "x": 270,
                     "y": 100,
                     "operations": "AI/ML",
-                    "tooltip": "Azure OpenAI, OpenAI, Claude, local & quantized models, Multimodal AI",
-                    "details": "<h2>AI & LLM Engineering</h2><p>Integrated large and small language models into production services, reducing manual intervention by 60%.</p><ul><li>Azure OpenAI, OpenAI & Claude APIs — multi-provider architecture switchable at runtime</li><li>Local & quantized model deployment — faster-whisper (CTranslate2, int8, CPU)</li><li>LLM-drafted outputs validated by deterministic safety rules and Pydantic schemas</li><li>Hand-written tool-calling agent loop (read-only)</li><li>Multimodal AI — text, image, sketch inputs</li><li>MSc Thesis: Sketch-based UI generation with GenAI</li></ul>"
+                    "tooltip": "Azure OpenAI, OpenAI, Claude, Groq, local & quantized models, Multimodal AI",
+                    "details": "<h2>AI & LLM Engineering</h2><p>Three years focused on large language models in production — generative AI, RAG, agents and local model deployment.</p><ul><li>Azure OpenAI, OpenAI, Anthropic Claude & Groq — multi-provider architecture switchable at runtime</li><li>Local & quantized model deployment — faster-whisper (CTranslate2, int8, CPU)</li><li>LLM evaluation — LLM-as-judge, groundedness, token & latency tracing</li><li>LLM drafts validated by deterministic safety rules and Pydantic schemas; structured output</li><li>Agentic tool-calling systems, incl. a hand-written read-only agent loop</li><li>Multimodal AI — text, image, sketch inputs</li><li>MSc Thesis: Sketch-based UI generation with GenAI</li></ul>"
                 },
                 {
                     "id": "langchain",
                     "type": "action",
-                    "label": "LangChain · RAG",
+                    "label": "LangChain · LangGraph · RAG",
                     "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
                     "x": 560,
                     "y": 60,
                     "operations": "RAG",
-                    "tooltip": "LangChain, LCEL, RAG, ChromaDB, Prompt Engineering",
-                    "details": "<h2>LangChain · RAG · Prompt Engineering</h2><p>Built AI systems combining LLMs with retrieval-augmented generation and custom prompt strategies.</p><ul><li><strong>LangChain</strong> — custom retriever + LCEL generation chain</li><li><strong>RAG</strong> — ChromaDB vector store, structure-aware chunking, per-document chunk caps for retrieval diversity</li><li><strong>Local embeddings</strong> — computed on-machine, never sent to a provider</li><li><strong>Prompt Engineering</strong> — context-aware, grounded responses</li><li>FAQ answer caching with Redis frequency ranking</li><li>SQL generation & validation in AI assistants</li></ul>"
+                    "tooltip": "LangChain, LangGraph, GraphRAG, ChromaDB, Neo4j, Prompt Engineering",
+                    "details": "<h2>LangChain · LangGraph · GraphRAG</h2><p>AI systems combining LLMs with retrieval-augmented generation, knowledge graphs and custom prompt strategies.</p><ul><li><strong>LangGraph</strong> — pipeline running vector retrieval and a Neo4j entity-graph walk in parallel for multi-document questions</li><li><strong>GraphRAG</strong> — ChromaDB (vector) + Neo4j (graph)</li><li><strong>LangChain</strong> — custom retriever + LCEL generation chain</li><li><strong>Prompt Engineering</strong> — context-aware, grounded responses</li><li>LLM-as-judge evaluation and per-call tracing</li><li>Versioned answer cache with O(1) invalidation (Redis)</li><li>SQL agent with validated query generation</li></ul>"
                 },
                 {
                     "id": "backend",
@@ -110,7 +110,7 @@
                     "y": 420,
                     "operations": "APIs",
                     "tooltip": "FastAPI, Django, NestJS, Node.js, REST APIs",
-                    "details": "<h2>Backend Engineering</h2><p>Designed and maintained scalable backend systems serving 500K+ API requests daily across distributed cloud infrastructure.</p><ul><li>FastAPI & Django (Python), NestJS (TypeScript)</li><li>Node.js — internal tools & admin panels</li><li>RESTful API design & integration</li><li>Shopify, eBay, AWS, DHL third-party APIs</li><li>Background jobs — Celery and BullMQ with retry, backoff & permanent-failure handling</li><li>Microservices architecture</li></ul>"
+                    "details": "<h2>Backend Engineering</h2><p>Designed and maintained scalable backend systems serving 500K+ API requests daily across distributed cloud infrastructure.</p><ul><li>FastAPI & Django (Python), NestJS (TypeScript)</li><li>Node.js — internal tools & admin panels</li><li>RESTful API design & integration</li><li>Shopify, eBay, Amazon, AWS and DHL courier third-party APIs</li><li>JWT & OAuth 2.0 authentication</li><li>Background jobs — Celery and BullMQ with retry, backoff & permanent-failure handling</li><li>Microservices architecture</li></ul>"
                 },
                 {
                     "id": "frameworks",
@@ -142,8 +142,8 @@
                     "x": 560,
                     "y": 260,
                     "operations": "2TB+",
-                    "tooltip": "PostgreSQL, MySQL, ChromaDB, Redis, Airtable — 2TB+ managed",
-                    "details": "<h2>Databases</h2><p>Managed high-volume databases exceeding 2TB with automated backups and performance tuning.</p><ul><li>PostgreSQL & MySQL — 2TB+ production DBs</li><li>PostgreSQL Row-Level Security & Alembic migrations for multi-tenant SaaS</li><li>ChromaDB — vector store for RAG</li><li>Redis — caching & job queues</li><li>NoSQL & Airtable — structured business data</li><li>Automated backups & optimised indexing</li></ul>"
+                    "tooltip": "PostgreSQL, MySQL, ChromaDB, Neo4j, Redis — 2TB+ managed",
+                    "details": "<h2>Databases</h2><p>Managed high-volume databases exceeding 2TB with automated backups and performance tuning.</p><ul><li>PostgreSQL & MySQL — 2TB+ production DBs, schema design & index tuning</li><li>SQLAlchemy, Alembic & Prisma</li><li>ChromaDB — vector store for RAG</li><li>Neo4j — graph database for GraphRAG entity walks</li><li>Redis — caching & job queues</li></ul>"
                 },
                 {
                     "id": "devops",
@@ -154,7 +154,7 @@
                     "y": 180,
                     "operations": "DevOps",
                     "tooltip": "Docker, CI/CD, GitHub Actions, monitoring dashboards",
-                    "details": "<h2>Docker & DevOps</h2><p>Containerised microservices and integrated Docker into CI/CD pipelines for consistent, automated deployments.</p><ul><li>Docker & Docker Compose — microservices</li><li>CI/CD pipelines — automated testing & deploys</li><li>GitHub Actions — 200+ automated tests on every push and on a 6-hour schedule, with failure alerts</li><li>Monitoring dashboards — uptime, health, error rates</li><li>Agile/Scrum — sprint planning & team leadership</li></ul>"
+                    "details": "<h2>Docker & DevOps</h2><p>Containerised microservices and integrated Docker into CI/CD pipelines for consistent, automated deployments.</p><ul><li>Docker & Docker Compose — microservices</li><li>CI/CD pipelines — automated testing & deploys</li><li>GitHub Actions — 200+ automated tests on every push and on a 6-hour schedule, with failure alerts</li><li>Monitoring dashboards — uptime, health, error rates</li><li>Monitoring & alerting, Linux, Git</li><li>Agile/Scrum — sprint planning & team leadership</li></ul>"
                 },
                 {
                     "id": "azure",
@@ -243,8 +243,8 @@
                     "x": 550,
                     "y": 300,
                     "operations": "2019–26",
-                    "tooltip": "Imara Software Solutions · Python / AI",
-                    "details": "<h2>Senior Software Engineer / AI Engineer</h2><p><strong>Imara Software Solutions</strong> · Jan 2019 – Mar 2026</p><ul><li>Designed scalable backend systems handling 500K+ daily API requests across distributed cloud infrastructure</li><li>Built FastAPI services integrating OpenAI APIs and LLMs — reduced manual intervention by 60%</li><li>Python (Django, FastAPI), Node.js — React admin panels and internal tools</li><li>Containerised microservices with Docker and integrated CI/CD pipelines for automated deployments</li><li>Managed 2TB+ PostgreSQL and MySQL databases with automated backups and optimised indexing</li><li>Integrated Shopify, eBay, and AWS APIs for product sync, order processing and payments</li><li>Developed AI-powered applications with OpenAI & Claude APIs, LangChain, RAG and prompt engineering</li><li>Azure cloud infrastructure automation and deployment</li><li>Mentored junior developers and led sprint planning (Agile/Scrum)</li><li>Low-code automation with Make.com, Bubble and Airtable</li></ul>"
+                    "tooltip": "Imara Software Solutions · HubEurope (UK) · Python / AI",
+                    "details": "<h2>Senior Software Engineer / AI Engineer</h2><p><strong>Imara Software Solutions</strong> · Jan 2019 – Mar 2026</p><h3>Client platform: HubEurope (UK) — e-commerce & logistics</h3><ul><li>Built and maintained REST API integrations with DHL and other couriers — shipment booking, label generation and tracking updates</li><li>Integrated eBay and Amazon marketplace channels: orders ingested automatically, fulfilment status returned to each channel</li><li>Developed the reporting layer and database work behind it: schema design, query optimisation and scheduled reports for operations staff</li></ul><h3>Platform & AI engineering across client engagements</h3><ul><li>Backend systems handling 500K+ API requests daily across distributed cloud infrastructure — REST APIs in Python (Django, FastAPI) and Node.js, React admin panels and internal tools</li><li>LLM-powered features with OpenAI & Claude APIs, LangChain, RAG and prompt engineering — incl. an internal knowledge assistant choosing between cited-document answers and a validated SQL agent</li><li>Docker microservices, CI/CD across staging and production; PostgreSQL & MySQL at 2TB+ with automated backups and optimised indexing; monitoring dashboards for uptime, health and error rates</li><li>Mentored junior developers and led sprint planning (Agile/Scrum)</li></ul>"
                 },
                 {
                     "id": "job2",
@@ -255,7 +255,7 @@
                     "y": 300,
                     "operations": "2014–18",
                     "tooltip": "Imara Software Solutions · PHP / Laravel",
-                    "details": "<h2>Software Developer</h2><p><strong>Imara Software Solutions</strong> · Nov 2014 – Dec 2018</p><ul><li>Built custom CMS solutions using PHP (Laravel, CodeIgniter) and WordPress</li><li>Dynamic web apps with HTML, CSS, JavaScript</li><li>Admin panels & e-commerce: product catalogues, cart, checkout flows</li><li>REST APIs — connected backend to frontend via AJAX/JSON</li><li>Git-based CI deployment workflows</li><li>MySQL — schema migrations & cross-site data syncing</li><li>SEO-optimised, mobile-responsive websites for SME clients</li></ul>"
+                    "details": "<h2>Software Developer</h2><p><strong>Imara Software Solutions</strong> · Nov 2014 – Dec 2018</p><ul><li>Built custom CMS solutions, web applications and e-commerce platforms in PHP (Laravel, CodeIgniter) and JavaScript</li><li>REST APIs and admin panel development</li><li>MySQL schema migrations and cross-site data syncing</li><li>Versioned Git-based CI deployments</li></ul>"
                 },
                 {
                     "id": "job0",
@@ -265,8 +265,19 @@
                     "x": 950,
                     "y": 300,
                     "operations": "2026+",
-                    "tooltip": "Remote · RAG, clinical AI, SaaS · Apr 2026 – Present",
-                    "details": "<h2>Freelance Software Engineer / AI Engineer</h2><p><strong>Remote</strong> · Apr 2026 – Present</p><p>Delivering remote client engagements alongside independent AI engineering projects, end to end from architecture through deployment.</p><ul><li><strong>Knowledge assistant</strong> (TypeScript, NestJS, Next.js, Chroma, Redis, PostgreSQL) — multi-provider RAG with local embeddings</li><li><strong>Clinical decision-support assistant</strong> (Python, FastAPI, React, Azure OpenAI) — LLM drafts checked by deterministic safety rules</li><li><strong>Speech recognition service</strong> (faster-whisper, CTranslate2) — local int8 CPU model, ~2x faster decoding at matching accuracy</li><li><strong>Document analysis application</strong> (FastAPI, React, Azure OpenAI & Document Intelligence)</li><li><strong>Multi-tenant SaaS backend</strong> (FastAPI, PostgreSQL, Celery, Redis)</li></ul>"
+                    "tooltip": "Remote · GraphRAG, speech, document AI, e-commerce · Apr 2026 – Present",
+                    "details": "<h2>Freelance Software Engineer / AI Engineer</h2><p><strong>Remote</strong> · Apr 2026 – Present</p><ul><li><strong>AI Knowledge Assistant</strong> (TypeScript, NestJS, Next.js, LangChain & LangGraph, ChromaDB, Neo4j, Redis, PostgreSQL) — GraphRAG chat assistant: a LangGraph pipeline runs vector retrieval and a Neo4j entity-graph walk in parallel for multi-document questions; LLM-as-judge evaluation, per-call tracing, versioned answer cache with O(1) invalidation, three runtime-switchable model providers with AES-256-GCM encrypted credentials, 179 unit tests in CI</li><li><strong>Speech recognition service</strong> (Python, FastAPI, faster-whisper on CTranslate2) — local int8 CPU model; decoding, thread count and audio segmentation chosen by measurement: ~2x faster decoding at matching accuracy plus a further 2.2x from thread configuration; model identifier and revision recorded on every response</li><li><strong>Document analysis application</strong> (Python, FastAPI, React, Azure OpenAI & Azure AI Document Intelligence) — OCR then model-generated assessment, JWT & Google Sign-In, Docker Compose</li><li><strong>Multi-channel e-commerce backend</strong> (FastAPI, PostgreSQL, SQLAlchemy, Alembic, Celery, Redis) — Shopify & eBay adapters behind a common interface, tenant scoping, Fernet-encrypted credentials, AI listing copy validated against Pydantic schemas</li></ul>"
+                },
+                {
+                    "id": "job_dental",
+                    "type": "action",
+                    "label": "Freelance AI Engineer — Dental Clinical AI",
+                    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
+                    "x": 950,
+                    "y": 500,
+                    "operations": "2026",
+                    "tooltip": "Stockholm · Dental Clinical AI Platform · Apr – Oct 2026",
+                    "details": "<h2>Freelance AI Engineer — Dental Clinical AI Platform</h2><p><strong>Stockholm, Sweden</strong> · Apr 2026 – Oct 2026</p><p>Designed and independently developed an AI-powered dental clinical management and decision-support platform, inspired by modern cloud-based dental practice management systems, to streamline clinical workflows. Stack: Python, FastAPI, React, TypeScript, PostgreSQL, Docker and Azure OpenAI, with Claude Code as the primary AI coding harness.</p><ul><li>LLM-assisted treatment and medication suggestions constrained to clinic-approved formularies, then validated by deterministic safety rules (allergies, pregnancy, age restrictions, drug interactions) — re-run at signing so a manual edit cannot bypass them</li><li>Read-only AI agent with tool calling and a hand-written execution loop capped at six rounds and four tool calls per round; de-identified model requests, Google OAuth, role-based access control and full audit logging</li><li>Secure PDF prescriptions with HMAC-SHA256 signatures and QR-code verification, so a third party can verify independently</li><li>200+ automated tests and GitHub Actions CI/CD on every push and on a six-hour schedule, with automated failure alerts</li></ul>"
                 }
             ],
             "connections": [
@@ -277,13 +288,17 @@
                 {
                     "start": "job1",
                     "end": "job0"
+                },
+                {
+                    "start": "job1",
+                    "end": "job_dental"
                 }
             ]
         },
         "projects": {
             "title": "Major Projects",
             "card": {
-                "description": "RAG assistants, clinical decision-support AI, document analysis, multi-tenant SaaS, IoT and a sketch-based GenAI thesis.",
+                "description": "GraphRAG assistants, dental clinical AI, speech recognition, document analysis, e-commerce backends, IoT and a sketch-based GenAI thesis.",
                 "tags": [
                     "Python",
                     "TypeScript",
@@ -301,8 +316,8 @@
                     "x": 400,
                     "y": 130,
                     "operations": "2022+",
-                    "tooltip": "FastAPI + OpenAI — 500K req/day, 60% automation gain",
-                    "details": "<h2>AI-Driven Data Pipeline</h2><p>Production system at Imara Software Solutions serving 500K+ API requests daily.</p><ul><li>FastAPI backend with OpenAI & LLM/SLM integration</li><li>NLP & image recognition to classify high-volume data</li><li>Reduced manual intervention by <strong>60%</strong></li><li>Docker containerised, Azure cloud deployed</li><li>Custom monitoring dashboard for uptime & error tracking</li></ul>"
+                    "tooltip": "FastAPI + LLMs — 500K req/day",
+                    "details": "<h2>AI-Driven Data Pipeline</h2><p>Production system at Imara Software Solutions serving 500K+ API requests daily.</p><ul><li>FastAPI backend with OpenAI & LLM/SLM integration</li><li>NLP & image recognition to classify high-volume data</li><li>Backend serving 500K+ API requests daily</li><li>Docker containerised, Azure cloud deployed</li><li>Custom monitoring dashboard for uptime & error tracking</li></ul>"
                 },
                 {
                     "id": "proj2",
@@ -373,45 +388,45 @@
                 {
                     "id": "proj8",
                     "type": "action",
-                    "label": "AI Knowledge Assistant v3 (RAG)",
+                    "label": "AI Knowledge Assistant (GraphRAG)",
                     "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
                     "x": 1080,
                     "y": 110,
                     "operations": "2026",
-                    "tooltip": "NestJS · Next.js · LangChain · Chroma · multi-provider LLM",
-                    "details": "<h2>SLM Assistant v3 — Multi-Tenant RAG Assistant</h2><p><a href='https://github.com/mohamedraiyans/slm-assistant-v3' target='_blank' style='color:var(--color-primary);'>View on GitHub →</a></p><p><strong>2026</strong> · A from-scratch TypeScript rewrite of the v2 Python prototype: users sign in with Google, upload documents and chat with an LLM that answers from retrieved context. Admins control which LLM providers are available.</p><ul><li><strong>Stack:</strong> Turborepo monorepo, NestJS + Prisma, Next.js 16 / React 19 / Tailwind 4, PostgreSQL, Chroma, Redis</li><li><strong>RAG:</strong> structure-aware chunking with per-document chunk caps for retrieval diversity; custom LangChain BaseRetriever over Chroma and an LCEL generation chain</li><li><strong>Multi-provider:</strong> three model providers (Groq open-weight, Azure OpenAI, Anthropic) switchable at runtime; embeddings computed locally with Hugging Face Transformers</li><li><strong>Security:</strong> Google OAuth2 + JWT httpOnly cookie, RBAC, AES-256-GCM encrypted provider API keys at rest</li><li><strong>Performance:</strong> Redis FAQ answer cache with frequency ranking, version-counter cache invalidation, provider rate-limit header tracking</li><li><strong>Speech service:</strong> Python FastAPI + faster-whisper (CTranslate2, int8, CPU) with BullMQ background processing — retries, backoff and permanent-failure handling</li></ul>"
+                    "tooltip": "NestJS · Next.js · LangGraph · ChromaDB · Neo4j · multi-provider LLM",
+                    "details": "<h2>AI Knowledge Assistant — GraphRAG</h2><p><a href='https://github.com/mohamedraiyans/slm-assistant-v3' target='_blank' style='color:var(--color-primary);'>View on GitHub →</a></p><p><strong>2026</strong> · A from-scratch TypeScript rewrite of the v2 Python prototype: a GraphRAG chat assistant where a LangGraph pipeline runs vector retrieval and a Neo4j entity-graph walk in parallel to answer multi-document questions.</p><ul><li><strong>Stack:</strong> TypeScript, NestJS, Next.js, LangChain & LangGraph, ChromaDB, Neo4j, Redis, PostgreSQL</li><li><strong>Evaluation:</strong> LLM-as-judge scoring and per-call tracing</li><li><strong>Caching:</strong> versioned answer cache with O(1) invalidation</li><li><strong>Multi-provider:</strong> three runtime-switchable model providers with AES-256-GCM encrypted credentials</li><li><strong>Quality:</strong> 179 unit tests in CI</li><li><strong>Speech service:</strong> Python FastAPI + faster-whisper (CTranslate2, int8, CPU), ~2x faster decoding at matching accuracy plus 2.2x from thread configuration; model identifier and revision recorded on every response</li></ul>"
                 },
                 {
                     "id": "proj9",
                     "type": "action",
-                    "label": "Clinic AI — Decision Support",
+                    "label": "Dental Clinical AI Platform",
                     "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
                     "x": 1080,
                     "y": 290,
                     "operations": "2026",
-                    "tooltip": "FastAPI · React · Azure OpenAI · deterministic safety checks",
-                    "details": "<h2>Clinic AI — Clinical Decision-Support Assistant</h2><p><a href='https://github.com/mohamedraiyans/clinic_ai' target='_blank' style='color:var(--color-primary);'>View on GitHub →</a></p><p><strong>2026</strong> · The doctor types a complaint and exam findings; the AI asks for missing information or drafts likely conditions and 2–3 medicines. The doctor reviews, edits and approves, and the app issues a digitally signed PDF prescription. <em>The AI drafts, the doctor decides.</em></p><ul><li><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, React + TypeScript, PostgreSQL, Docker Compose</li><li><strong>LLM drafting:</strong> medicine suggestions restricted to the clinic formulary; Azure OpenAI primary with Groq fallback</li><li><strong>Deterministic safety rules:</strong> allergies, pregnancy, age and drug interactions checked in plain code, not by the AI</li><li><strong>Agent:</strong> read-only tool-calling assistant with a hand-written agent loop</li><li><strong>Privacy & security:</strong> de-identified model calls, Google OAuth with doctor allowlist, audit logging</li><li><strong>Prescriptions:</strong> HMAC-signed PDFs with QR verification</li><li><strong>Quality:</strong> 200+ automated tests in GitHub Actions on every push and every 6 hours, with automatic failure alerts</li></ul>"
+                    "tooltip": "FastAPI · React · Azure OpenAI · deterministic safety checks · Claude Code",
+                    "details": "<h2>Dental Clinical AI Platform</h2><p><a href='https://github.com/mohamedraiyans/clinic_ai' target='_blank' style='color:var(--color-primary);'>View on GitHub →</a></p><p><strong>Apr – Oct 2026 · Stockholm</strong> · An AI-powered clinical management and decision-support platform for dental professionals. <em>The AI drafts, the clinician decides.</em></p><ul><li><strong>Stack:</strong> Python, FastAPI, React, TypeScript, PostgreSQL, Docker, Azure OpenAI; Claude Code as primary AI coding harness</li><li><strong>LLM suggestions:</strong> treatment and medication suggestions constrained to clinic-approved formularies</li><li><strong>Deterministic safety rules:</strong> allergies, pregnancy, age restrictions and drug interactions — re-run at signing so manual edits cannot bypass them</li><li><strong>Agent:</strong> read-only tool-calling agent, hand-written loop capped at 6 rounds / 4 tool calls per round; de-identified requests, Google OAuth, RBAC, audit logging</li><li><strong>Prescriptions:</strong> HMAC-SHA256 signed PDFs with QR verification</li><li><strong>Quality:</strong> 200+ tests, GitHub Actions on every push and every 6 hours with failure alerts</li></ul>"
                 },
                 {
                     "id": "proj10",
                     "type": "action",
-                    "label": "DocScan AI — Document Analysis",
+                    "label": "Document Analysis Application",
                     "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
                     "x": 830,
                     "y": 340,
                     "operations": "2026",
                     "tooltip": "Azure OpenAI · Document Intelligence · FastAPI · React",
-                    "details": "<h2>DocScan AI — Document Analysis Application</h2><p><a href='https://github.com/mohamedraiyans/doc-scan' target='_blank' style='color:var(--color-primary);'>View on GitHub →</a></p><p><strong>2026</strong> · Upload a resume and receive an AI-generated score, summary, extracted skills and concrete improvement suggestions through a designed interface.</p><ul><li><strong>Pipeline:</strong> file upload → Azure AI Document Intelligence (OCR) → Azure OpenAI (scoring, summary, suggestions) → PostgreSQL persistence → Azure Blob Storage backup</li><li><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, React (Vite), PostgreSQL</li><li><strong>Auth:</strong> JWT (OAuth2 password flow) and Google Sign-In, bcrypt password hashing, admin user management</li><li><strong>Infra:</strong> containerised with Docker Compose (Postgres + backend + nginx-served frontend)</li></ul>"
+                    "details": "<h2>DocScan AI — Document Analysis Application</h2><p><a href='https://github.com/mohamedraiyans/doc-scan' target='_blank' style='color:var(--color-primary);'>View on GitHub →</a></p><p><strong>2026</strong> · Upload a resume and receive an AI-generated score, summary, extracted skills and concrete improvement suggestions through a designed interface.</p><ul><li><strong>Pipeline:</strong> file upload → Azure AI Document Intelligence (OCR) → Azure OpenAI (scoring, summary, suggestions) → PostgreSQL persistence → Azure Blob Storage backup</li><li><strong>Stack:</strong> Python, FastAPI, SQLAlchemy, React (Vite), PostgreSQL</li><li><strong>Output:</strong> OCR followed by model-generated assessment returned through a designed interface</li><li><strong>Auth:</strong> JWT (OAuth2 password flow) and Google Sign-In, bcrypt password hashing, admin user management</li><li><strong>Infra:</strong> containerised with Docker Compose (Postgres + backend + nginx-served frontend)</li></ul>"
                 },
                 {
                     "id": "proj11",
                     "type": "action",
-                    "label": "DropshipAI — Multi-Tenant SaaS",
+                    "label": "Multi-Channel E-Commerce Backend",
                     "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
                     "x": 1080,
                     "y": 470,
                     "operations": "2026",
-                    "tooltip": "FastAPI · Postgres RLS · Celery · Shopify / eBay · PayPal",
+                    "tooltip": "FastAPI · PostgreSQL · Celery · Shopify / eBay adapters",
                     "details": "<h2>DropshipAI — Multi-Channel Listing & Inventory Sync</h2><p><a href='https://github.com/mohamedraiyans/drop-shipping' target='_blank' style='color:var(--color-primary);'>View on GitHub →</a></p><p><strong>2026</strong> · A multi-tenant SaaS where a seller creates one product listing and publishes it, AI-optimised per platform, to Shopify, eBay and their own website — with stock synced across every channel whenever a sale happens.</p><ul><li><strong>Stack:</strong> FastAPI, PostgreSQL with Alembic, Celery + Redis, Docker Compose</li><li><strong>Tenant isolation:</strong> shared database with two layers — a scoped-query guard in app code and Postgres Row-Level Security policies</li><li><strong>AI listing enrichment:</strong> Azure OpenAI output validated against Pydantic schemas, falling back to seller text if invalid</li><li><strong>Channel adapters:</strong> common interface with Shopify and eBay implementations, extensible to new marketplaces</li><li><strong>Stock sync:</strong> webhooks as primary path, 5-minute Celery poll as backup; nightly reorder alerts from sales-velocity math</li><li><strong>Billing & security:</strong> PayPal Subscriptions with plan-based channel limits, Google OAuth, Fernet-encrypted channel credentials</li></ul>"
                 }
             ],
@@ -465,7 +480,7 @@
         "education": {
             "title": "Education",
             "card": {
-                "description": "MSc Computer & Systems Sciences (Stockholm University) + BSc Information Technology (Greenwich).",
+                "description": "MSc Computer & Systems Sciences (Stockholm University) + BSc (Hons) Computing (Greenwich).",
                 "tags": [
                     "Stockholm University",
                     "MSc",
@@ -477,13 +492,13 @@
                 {
                     "id": "edu1",
                     "type": "trigger",
-                    "label": "BSc Information Technology",
+                    "label": "BSc (Hons) Computing",
                     "icon": "https://cdn-icons-png.flaticon.com/512/2231/2231662.png",
                     "x": 150,
                     "y": 280,
                     "operations": "2013–14",
                     "tooltip": "University of Greenwich — Web & DB Engineering",
-                    "details": "<h2>Bachelor's Degree in Information Technology</h2><p><strong>University of Greenwich</strong> · 2013 – 2014</p><ul><li>Web Engineering</li><li>Database Engineering</li><li>Programming Frameworks</li></ul>"
+                    "details": "<h2>BSc (Hons) Computing</h2><p><strong>University of Greenwich, United Kingdom</strong> · 2013 – 2014</p><ul><li>Web Engineering</li><li>Database Engineering</li><li>Programming Frameworks</li></ul>"
                 },
                 {
                     "id": "edu2",
@@ -494,7 +509,7 @@
                     "y": 280,
                     "operations": "2023–25",
                     "tooltip": "Stockholm University — ML, AI, IoT, Cyber Forensics",
-                    "details": "<h2>Master's Degree — Computer and Systems Sciences</h2><p><strong>Stockholm University</strong> · Sep 2023 – Oct 2025</p><ul><li>Machine Learning, AI, Data Mining</li><li>IoT Services, Information Security, Cyber Forensics</li><li>IT Management, ERP Systems, Research Methodology</li><li>IoT Labs: Raspberry Pi, CircuitPython, MQTT</li><li><strong>Thesis:</strong> <a href='https://www.diva-portal.org/smash/record.jsf?pid=diva2:1999524' target='_blank' style='color:var(--color-primary);'>Programming Through Sketching — Non-Linguistic Interaction with Generative AI →</a></li><li>Tools: React, Python, Java, Raspberry Pi, Android</li></ul>"
+                    "details": "<h2>Master's Degree — Computer and Systems Sciences</h2><p><strong>Stockholm University</strong> · Sep 2023 – Oct 2025</p><ul><li>Data Mining</li><li>IoT Services, Introduction to Information Security, Cyber Forensics</li><li>Strategic IT Management, Enterprise Computing & ERP Systems</li><li>Scientific Communication & Research Methodology (grade A)</li><li>IoT Labs: Raspberry Pi, CircuitPython, MQTT</li><li><strong>Thesis:</strong> <a href='https://www.diva-portal.org/smash/record.jsf?pid=diva2:1999524' target='_blank' style='color:var(--color-primary);'>Programming Through Sketching — Non-Linguistic Interaction with Generative AI →</a></li><li>Tools: React, Python, Java, Raspberry Pi, Android</li></ul>"
                 }
             ],
             "connections": [
@@ -510,8 +525,8 @@
                 "description": "Production scale, AI/LLM wins, cloud leadership, published research — highlights from 9+ years.",
                 "tags": [
                     "500K req/day",
-                    "60% Automation",
                     "LLM/RAG",
+                    "GraphRAG",
                     "Azure",
                     "Published"
                 ]
@@ -525,8 +540,8 @@
                     "x": 500,
                     "y": 60,
                     "operations": "9+ yrs",
-                    "tooltip": "Senior Software Engineer · Stockholm, Sweden",
-                    "details": "<h2>Mohamed Raiyan</h2><p>Senior Software Engineer / AI Engineer · Eskilstuna, Sweden</p><ul><li>📧 raiyanmfm@gmail.com</li><li>📞 +46 767 516 351</li><li><a href='https://www.linkedin.com/in/raiyans/' target='_blank' style='color:var(--color-primary);'>LinkedIn Profile →</a></li><li>MSc Computer and Systems Sciences — Stockholm University 2025</li><li>BSc Information Technology — University of Greenwich 2014</li></ul>"
+                    "tooltip": "Senior Software Engineer / AI Engineer · Dubai, UAE",
+                    "details": "<h2>Mohamed Raiyan</h2><p>Senior Software Engineer / AI Engineer · Dubai, United Arab Emirates</p><ul><li>📧 raiyanmfm@gmail.com</li><li>📞 +971 56 576 0577</li><li><a href='https://www.linkedin.com/in/raiyans/' target='_blank' style='color:var(--color-primary);'>LinkedIn Profile →</a></li><li>MSc Computer and Systems Sciences — Stockholm University 2025</li><li>BSc (Hons) Computing — University of Greenwich 2014</li></ul>"
                 },
                 {
                     "id": "rec1",
@@ -547,8 +562,8 @@
                     "x": 340,
                     "y": 280,
                     "operations": "AI/LLM",
-                    "tooltip": "OpenAI, Claude, LangChain, RAG, Fine-tuning, Multimodal AI",
-                    "details": "<div class='rec-card'><div class='rec-avatar'>🧠</div><h2>LLM & AI Engineering</h2><p class='rec-title'>OpenAI · Claude · LangChain · RAG · Fine-tuning · Multimodal AI</p><blockquote class='rec-quote'>Developed and integrated AI-powered applications using Large Language Models (LLMs) and Small Language Models (SLMs), including Azure OpenAI, OpenAI and Claude APIs. Built RAG pipelines with LangChain and ChromaDB, multi-provider LLM architectures, local quantized model deployment, prompt engineering and multimodal AI for intelligent data processing and automation workflows.</blockquote><span class='rec-date'>Senior Software Engineer · Imara Software Solutions · 2019–2026</span></div>"
+                    "tooltip": "OpenAI, Claude, LangChain, LangGraph, RAG, GraphRAG, Multimodal AI",
+                    "details": "<div class='rec-card'><div class='rec-avatar'>🧠</div><h2>LLM & AI Engineering</h2><p class='rec-title'>OpenAI · Claude · LangChain · LangGraph · GraphRAG · Multimodal AI</p><blockquote class='rec-quote'>Three years building LLM applications in production: generative AI, RAG and GraphRAG (LangGraph, ChromaDB, Neo4j), agentic tool-calling systems, multi-provider LLM architecture (Azure OpenAI, OpenAI, Claude, Groq), LLM-as-judge evaluation and local quantized model deployment.</blockquote><span class='rec-date'>Senior Software Engineer · Imara Software Solutions · 2019–2026</span></div>"
                 },
                 {
                     "id": "rec_devops",
@@ -570,29 +585,29 @@
                     "y": 280,
                     "operations": "Cloud",
                     "tooltip": "Azure cloud infrastructure automation & deployment",
-                    "details": "<div class='rec-card'><div class='rec-avatar'>☁️</div><h2>Azure Cloud Infrastructure</h2><p class='rec-title'>Imara Software Solutions · 2019–2026</p><blockquote class='rec-quote'>Contributed to cloud infrastructure automation and deployment processes, working with Azure services and containerized environments to support scalable production systems handling 500K+ daily requests.</blockquote><span class='rec-date'>Senior Software Engineer</span></div>"
+                    "details": "<div class='rec-card'><div class='rec-avatar'>☁️</div><h2>Azure Cloud Infrastructure</h2><p class='rec-title'>Imara Software Solutions · 2019–2026</p><blockquote class='rec-quote'>Cloud work on Microsoft Azure and AWS — Azure OpenAI and Azure AI Document Intelligence in AI applications, plus containerized services supporting production systems at 500K+ daily requests.</blockquote><span class='rec-date'>Senior Software Engineer</span></div>"
                 },
                 {
                     "id": "rec2",
                     "type": "action",
-                    "label": "60% Automation Gain",
+                    "label": "LLMs in Production",
                     "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
                     "x": 100,
                     "y": 480,
                     "operations": "Impact",
-                    "tooltip": "LLM integration reduced manual work by 60%",
-                    "details": "<div class='rec-card'><div class='rec-avatar'>🤖</div><h2>AI-Driven Automation</h2><p class='rec-title'>FastAPI + OpenAI + LLM/SLM</p><blockquote class='rec-quote'>Spearheaded development of high-performance Python services integrating OpenAI APIs and LLMs to process and classify high-volume data streams, reducing manual intervention by 60%.</blockquote><span class='rec-date'>Senior Software Engineer · Imara Software Solutions</span></div>"
+                    "tooltip": "Three years focused on LLMs in production",
+                    "details": "<div class='rec-card'><div class='rec-avatar'>🤖</div><h2>AI-Powered Applications</h2><p class='rec-title'>OpenAI · Claude · LangChain · RAG</p><blockquote class='rec-quote'>Integrated LLM-powered features into client products using OpenAI and Anthropic Claude APIs, LangChain, retrieval-augmented generation and prompt engineering — including an internal knowledge assistant that chose between answering from cited documents and querying a database through a validated SQL agent.</blockquote><span class='rec-date'>Senior Software Engineer · Imara Software Solutions</span></div>"
                 },
                 {
                     "id": "rec_integrations",
                     "type": "action",
-                    "label": "Shopify / eBay / AWS",
+                    "label": "Courier & Marketplace APIs",
                     "icon": "https://cdn.simpleicons.org/shopify",
                     "x": 340,
                     "y": 480,
                     "operations": "APIs",
-                    "tooltip": "Third-party API integrations for e-commerce & logistics",
-                    "details": "<div class='rec-card'><div class='rec-avatar'>🔗</div><h2>Multi-Platform Integrations</h2><p class='rec-title'>Shopify · eBay · AWS · DHL · 2019–2026</p><blockquote class='rec-quote'>Led integration of third-party APIs including Shopify, eBay, and AWS services for product sync, order processing, and secure payment flows. Also integrated DHL and courier provider APIs for HubEurope logistics automation workflows.</blockquote><span class='rec-date'>Senior Software Engineer</span></div>"
+                    "tooltip": "DHL, eBay, Amazon, Shopify integrations",
+                    "details": "<div class='rec-card'><div class='rec-avatar'>🔗</div><h2>Multi-Platform Integrations</h2><p class='rec-title'>DHL · eBay · Amazon · Shopify · 2019–2026</p><blockquote class='rec-quote'>Built REST API integrations with DHL and other couriers (shipment booking, label generation, tracking) and integrated eBay and Amazon marketplace channels so orders were ingested automatically and fulfilment status returned to each channel.</blockquote><span class='rec-date'>Senior Software Engineer · HubEurope platform</span></div>"
                 },
                 {
                     "id": "rec_leadership",
@@ -604,17 +619,6 @@
                     "operations": "Agile",
                     "tooltip": "Mentored junior devs, led sprint planning, Agile/Scrum",
                     "details": "<div class='rec-card'><div class='rec-avatar'>👥</div><h2>Team Leadership & Agile</h2><p class='rec-title'>Imara Software Solutions · 2019–2026</p><blockquote class='rec-quote'>Mentored junior developers, led sprint planning, and ensured Agile/Scrum practices were followed consistently across the engineering team. Drove a culture of code quality and continuous improvement.</blockquote><span class='rec-date'>Senior Software Engineer · 7 years</span></div>"
-                },
-                {
-                    "id": "rec_lowcode",
-                    "type": "action",
-                    "label": "Low-Code Automation",
-                    "icon": "https://cdn.simpleicons.org/make",
-                    "x": 820,
-                    "y": 480,
-                    "operations": "make.com",
-                    "tooltip": "make.com, Bubble, Airtable — internal automation",
-                    "details": "<div class='rec-card'><div class='rec-avatar'>⚙️</div><h2>Low-Code & No-Code Automation</h2><p class='rec-title'>make.com · Bubble · Airtable · 2019–2026</p><blockquote class='rec-quote'>Accelerated internal tool development and business process automation by leveraging low-code/no-code platforms (make.com, Bubble) and managing structured data within NoSQL stores and tools like Airtable — significantly reducing manual operational overhead.</blockquote><span class='rec-date'>Senior Software Engineer · Imara Software Solutions</span></div>"
                 },
                 {
                     "id": "rec3",
@@ -636,7 +640,7 @@
                     "y": 660,
                     "operations": "CI",
                     "tooltip": "GitHub Actions on every push and every 6 hours",
-                    "details": "<div class='rec-card'><div class='rec-avatar'>✅</div><h2>Tested & Measured AI Systems</h2><p class='rec-title'>Freelance · 2026</p><blockquote class='rec-quote'>Clinical AI assistant backed by 200+ automated tests in GitHub Actions on every push and every 6 hours with failure alerts. Speech recognition service tuned by measurement rather than library defaults — roughly 2x faster decoding at matching accuracy, plus a further 2.2x from correct thread configuration.</blockquote><span class='rec-date'>Software / AI Engineer · 2026</span></div>"
+                    "details": "<div class='rec-card'><div class='rec-avatar'>✅</div><h2>Tested & Measured AI Systems</h2><p class='rec-title'>Freelance · 2026</p><blockquote class='rec-quote'>Dental clinical AI platform backed by 200+ automated tests in GitHub Actions on every push and every 6 hours with failure alerts. Speech recognition service tuned by measurement rather than library defaults — roughly 2x faster decoding at matching accuracy, plus a further 2.2x from correct thread configuration.</blockquote><span class='rec-date'>Software / AI Engineer · 2026</span></div>"
                 }
             ],
             "connections": [
@@ -667,10 +671,6 @@
                 {
                     "start": "rec_devops",
                     "end": "rec_leadership"
-                },
-                {
-                    "start": "rec_azure",
-                    "end": "rec_lowcode"
                 },
                 {
                     "start": "rec_integrations",
