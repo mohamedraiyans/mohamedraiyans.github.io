@@ -1,19 +1,19 @@
 {
     "profile": {
         "name": "Mohamed Raiyan",
-        "title": "Senior Software Engineer | AI Engineer",
+        "title": "Software Engineer | AI Engineer",
         "subtitle": "Backend Engineer · Full-Stack Developer · Applied AI",
-        "company": "Available Immediately · Dubai",
+        "company": "Available Immediately · Relocating to Dubai",
         "tagline": "Building scalable backend systems, REST APIs and production AI applications — 9+ years, the last three focused on large language models.",
-        "bio": "Software and AI engineer with 9+ years building scalable backend systems, high-performance REST APIs and AI-powered applications, the last three focused on large language models in production. Hands-on with generative AI, retrieval-augmented generation (RAG), agentic tool-calling systems, multi-provider LLM architecture and local or quantized model deployment, in Python and TypeScript. MSc in Computer and Systems Sciences, Stockholm University. Based in Dubai, United Arab Emirates, available immediately and open to UAE visa sponsorship.",
-        "location": "Dubai, United Arab Emirates",
+        "bio": "Software and AI engineer with 9+ years building scalable backend systems, high-performance REST APIs and AI-powered applications, the last three focused on large language models in production. Hands-on with generative AI, retrieval-augmented generation (RAG), agentic tool-calling systems, multi-provider LLM architecture and local or quantized model deployment, in Python and TypeScript. MSc in Computer and Systems Sciences, Stockholm University. Relocating to Dubai, United Arab Emirates, available immediately and open to UAE visa sponsorship.",
+        "location": "Relocating to Dubai, UAE",
         "nationality": "Available Immediately · Open to UAE Visa Sponsorship 🇦🇪",
         "dob": "MSc Computer & Systems Sciences · Stockholm University",
         "languages": "English (Fluent) · Swedish (Learning)"
     },
     "contact": {
-        "phone": "+971565760577",
-        "phoneDisplay": "+971 56 576 0577",
+        "phone": "+46767516351",
+        "phoneDisplay": "+46 767 516 351 (WhatsApp)",
         "email": "raiyanmfm@gmail.com",
         "linkedin": "https://www.linkedin.com/in/raiyans/",
         "linkedinDisplay": "linkedin.com/in/raiyans",
@@ -498,7 +498,7 @@
                     "y": 280,
                     "operations": "2013–14",
                     "tooltip": "University of Greenwich — Web & DB Engineering",
-                    "details": "<h2>BSc (Hons) Computing</h2><p><strong>University of Greenwich, United Kingdom</strong> · 2013 – 2014</p><ul><li>Web Engineering</li><li>Database Engineering</li><li>Programming Frameworks</li></ul>"
+                    "details": "<h2>BSc (Hons) Computing</h2><p><strong>University of Greenwich, United Kingdom</strong> · 2013 – 2014</p><ul><li>Second Class Honours (2nd Division)</li><li>Web Engineering</li><li>Database Engineering</li><li>Programming Frameworks</li></ul>"
                 },
                 {
                     "id": "edu2",
@@ -540,8 +540,8 @@
                     "x": 500,
                     "y": 60,
                     "operations": "9+ yrs",
-                    "tooltip": "Senior Software Engineer / AI Engineer · Dubai, UAE",
-                    "details": "<h2>Mohamed Raiyan</h2><p>Senior Software Engineer / AI Engineer · Dubai, United Arab Emirates</p><ul><li>📧 raiyanmfm@gmail.com</li><li>📞 +971 56 576 0577</li><li><a href='https://www.linkedin.com/in/raiyans/' target='_blank' style='color:var(--color-primary);'>LinkedIn Profile →</a></li><li>MSc Computer and Systems Sciences — Stockholm University 2025</li><li>BSc (Hons) Computing — University of Greenwich 2014</li></ul>"
+                    "tooltip": "Software Engineer / AI Engineer · Relocating to Dubai, UAE",
+                    "details": "<h2>Mohamed Raiyan</h2><p>Software Engineer / AI Engineer · Relocating to Dubai, UAE</p><ul><li>📧 raiyanmfm@gmail.com</li><li>📞 +46 767 516 351 (WhatsApp)</li><li><a href='https://www.linkedin.com/in/raiyans/' target='_blank' style='color:var(--color-primary);'>LinkedIn Profile →</a></li><li>MSc Computer and Systems Sciences — Stockholm University 2025</li><li>BSc (Hons) Computing — University of Greenwich 2014</li></ul>"
                 },
                 {
                     "id": "rec1",
