@@ -1,0 +1,11 @@
+{
+  "name": "quran-checker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quran recitation checker: data layer (text, juz, surah, verse navigation)",
+  "type": "module",
+  "scripts": {
+    "build-data": "node scripts/build-data.mjs",
+    "test": "node --test test/"
+  }
+}
